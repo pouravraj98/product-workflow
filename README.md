@@ -114,7 +114,7 @@ The default tracks are Backend, SDK, UI, Admin/Dashboard. Modify these in the sk
 If you have multiple product lines, update the product list in `/prioritize` and `context/product.md`.
 
 ### Scoring
-The prioritization scoring (initiative alignment, demand, competitive pressure) can be adjusted in `.claude/skills/prioritize.md`.
+The prioritization scoring (initiative alignment, demand, competitive pressure) can be adjusted in `.claude/commands/prioritize.md`.
 
 ### Templates
 Modify `templates/` to match your team's PRD format, design brief format, etc.

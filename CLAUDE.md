@@ -23,7 +23,7 @@ After /decode, features are assigned to one or more tracks. Customize these trac
 - **Combo** — Multiple tracks for a single feature
 
 ### Locations
-- Skills: `.claude/skills/` directory (Claude Code slash commands)
+- Skills: `.claude/commands/` directory (Claude Code slash commands)
 - Context files: `context/` directory (org-specific — customize these)
 - Output templates: `templates/` directory
 - Real examples: `examples/` directory
